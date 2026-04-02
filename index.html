@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Ziyad Ouadi | Développeur SLAM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div class="bg-grid"></div>
+
+    <nav class="navbar">
+        <div class="logo">&lt;Ziyad<span>.Dev</span>/&gt;</div>
+        <ul class="nav-links">
+            <li><a href="#about">Parcours</a></li>
+            <li><a href="#cv-en-ligne">Mon CV</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#veille">Veille Techno</a></li>
+            <li><a href="#contact" class="btn-contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="accueil" class="hero">
+        <canvas id="canvas-matrix" class="matrix-bg"></canvas>
+        
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal glass-card" data-tilt>
+            <div class="mac-window-bar">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+            <div class="terminal-body">
+                <p class="code-comment">// Bienvenue sur mon portfolio</p>
+                <h1>Ziyad Ouadi</h1>
+                <h2>Développeur d'Applications <span class="highlight">BTS SIO SLAM</span><span class="cursor">_</span></h2>
+                <p>Actuellement étudiant en deuxième année de BTS SIO (Services Informatiques aux Organisations).</p>
+                <p>Je me spécialise dans le développement d'applications (option SLAM).</p>
+                <div class="hero-btns">
+                    <a href="#projets" class="btn primary"><i class="fas fa-code"></i> Voir mes réalisations</a>
+                    <a href="#cv-en-ligne" class="btn secondary"><i class="fas fa-file-code"></i> Voir mon CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section id="about" class="section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Mon Parcours</h2>
+            <div class="timeline">
+                
+                <div class="timeline-item left reveal">
+                    <div class="timeline-content glass-card" data-tilt>
+                        <span class="date">2021 - 2022</span>
+                        <h3>Stage 1ère BAC PRO SN RISC</h3>
+                        <p>SAS STAR CONSEIL</p>
+                        <ul>
+                            <li>Support IT : Dépannage informatique pour les collaborateurs (Réseau, imprimantes, PC).</li>
+                            <li>Logiciel Métier : Utilisation professionnelle de Ciel Compta (Saisie, opérations courantes).</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item right reveal">
+                    <div class="timeline-content glass-card" data-tilt>
+                        <span class="date">2022 - 2023</span>
+                        <h3>Bac Pro SN RISC & Stage Terminale</h3>
+                        <p>Lycée Léonard de Vinci (Bagneux) & INFOMAC</p>
+                        <ul>
+                            <li>Obtention du Baccalauréat Professionnel SN RISC.</li>
+                            <li>Stage INFOMAC : Assistance technique en atelier, réception et restitution du matériel client.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item left reveal">
+                    <div class="timeline-content glass-card border-neon" data-tilt>
+                        <span class="date highlight">2024 - En cours</span>
+                        <h3>BTS SIO Spécialité SLAM</h3>
+                        <p>Lycée Voillaume (Aulnay-sous-Bois)</p>
+                        <ul>
+                            <li>Conception et développement de solutions logicielles et applications métiers.</li>
+                            <li>Mise en pratique de l'architecture MVC et du développement C# / PHP / HTML.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item right reveal">
+                    <div class="timeline-content glass-card" data-tilt>
+                        <span class="date">2024 - 2025</span>
+                        <h3>Stage 1ère Année BTS SIO SLAM</h3>
+                        <p>INFOMAC</p>
+                        <ul>
+                            <li>Maintenance Informatique : Diagnostic pannes et réparation hardware/software.</li>
+                            <li>Gestion client : Accueil physique des clients en magasin et prise en charge de leurs demandes.</li>
+                            <li>Installation : Remise en état et configuration de postes de travail.</li>
+                            <li>Développement : Création d'un assistant virtuel (Chatbot) capable de répondre automatiquement aux questions des clients.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item left reveal">
+                    <div class="timeline-content glass-card" data-tilt>
+                        <span class="date highlight">2026</span>
+                        <h3>Stage 2ème Année BTS SIO SLAM</h3>
+                        <p>SAS STAR CONSEIL</p>
+                        <ul>
+                            <li>Développement d'un outil interne pour cabinet d'expertise comptable (planification, suivi d'activité) en C# WinForms.</li>
+                            <li>Intégration d'un assistant intelligent local (RAG) avec Python, LangChain et Ollama.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="cv-en-ligne" class="section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Mon CV</h2>
+            <div class="cv-container glass-card reveal" data-tilt>
+                
+                <div class="cv-header border-bottom-neon">
+                    <div class="cv-header-content">
+                        <h3 class="highlight">ZIYAD OUADI</h3>
+                        <h4>ÉTUDIANT DÉVELOPPEUR D'APPLICATIONS (BTS SIO SLAM)</h4>
+                    </div>
+                    <div class="cv-contact">
+                        <p><i class="fas fa-phone"></i> 07 75 81 40 21</p>
+                        <p><i class="fas fa-envelope"></i> ziyadouadi7@gmail.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 4 Rue Edmond Rostand, Châtillon 92320</p>
+                    </div>
+                </div>
+
+<div class="cv-body">
+                    <div class="cv-sidebar">
+                        <div class="cv-section">
+                            <h5 class="glow-blue"><i class="fas fa-graduation-cap"></i> Diplômes & Formations</h5>
+                            <div class="cv-item">
+                                <span class="cv-date">Depuis 2024 (En cours)</span>
+                                <h6>Lycée Voillaume</h6>
+                                <p>BTS SIO Option SLAM</p>
+                            </div>
+                            <div class="cv-item">
+                                <span class="cv-date">2023</span>
+                                <h6>LP Léonard de Vinci</h6>
+                                <p>Baccalauréat Professionnel RISC</p>
+                            </div>
+                        </div>
+
+                        <div class="cv-section">
+                            <h5 class="glow-purple"><i class="fas fa-laptop-code"></i> Compétences</h5>
+                            <ul class="cv-skills">
+                                <li><strong>Dev Web:</strong> PHP, HTML</li>
+                                <li><strong>Dev Logiciel:</strong> C#, Python</li>
+                                <li><strong>BDD:</strong> MySQL, SQL Server</li>
+                                <li><strong>IA & Data:</strong> LangChain, Ollama (RAG), Entity Framework</li>
+                                <li><strong>Système:</strong> Windows</li>
+                                <li><strong>Outils:</strong> Visual Studio, Github, Laragon</li>
+                                <li><strong>Hardware:</strong> Maintenance</li>
+                                <li><strong>Pro:</strong> Ciel Compta</li>
+                            </ul>
+                        </div>
+
+                        <div class="cv-section">
+                            <h5 class="glow-green"><i class="fas fa-language"></i> Langues</h5>
+                            <ul class="cv-skills">
+                                <li><strong>Français:</strong> Langue maternelle</li>
+                                <li><strong>Anglais:</strong> B1</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="cv-main">
+                        <div class="cv-section">
+                            <h5 class="glow-orange"><i class="fas fa-briefcase"></i> Expériences Professionnelles</h5>
+                            <div class="cv-item">
+                                <span class="cv-date">2026</span>
+                                <h6>Stage en 2ème Année BTS SIO SLAM - SAS STAR CONSEIL</h6>
+                                <ul>
+                                    <li>Développement d'un outil interne pour un cabinet d'expertise comptable (planification et suivi d'activité) en C# WinForms.</li>
+                                    <li>Mise en place d'un moteur d'IA local (RAG) avec Python, LangChain et Ollama.</li>
+                                    <li>Modélisation et gestion de base de données via Entity Framework et SQL Server.</li>
+                                </ul>
+                            </div>
+                            <div class="cv-item">
+                                <span class="cv-date">2024 - 2025</span>
+                                <h6>Stage en 1ère Année BTS SIO SLAM - INFOMAC</h6>
+                                <ul>
+                                    <li>Maintenance Informatique : Diagnostic pannes et réparation hardware/software.</li>
+                                    <li>Gestion client : Accueil physique des clients en magasin et prise en charge.</li>
+                                    <li>Installation : Remise en état et configuration de postes de travail.</li>
+                                </ul>
+                            </div>
+                            <div class="cv-item">
+                                <span class="cv-date">2022 - 2023</span>
+                                <h6>Stage en Terminale BAC PRO SN RISC - INFOMAC</h6>
+                                <ul>
+                                    <li>Assistance Technique en atelier.</li>
+                                    <li>Réception et restitution du matériel client.</li>
+                                </ul>
+                            </div>
+                            <div class="cv-item">
+                                <span class="cv-date">2021 - 2022</span>
+                                <h6>Stage en Première BAC PRO SN RISC - SAS STAR CONSEIL</h6>
+                                <ul>
+                                    <li>Logiciel Métier : Utilisation professionnelle de Ciel Compta.</li>
+                                    <li>Support IT : Dépannage informatique pour les collaborateurs.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="cv-section">
+                            <h5 class="glow-yellow"><i class="fas fa-project-diagram"></i> Projets Académiques</h5>
+                            <div class="cv-item">
+                                <h6>Appli-CR - Secrétariat</h6>
+                                <ul>
+                                    <li>Logiciel de bureau pour la gestion des visiteurs et la consultation de leurs rapports de visite.</li>
+                                    <li>Création d'une interface Windows Forms (C#) avec gestion des accès utilisateurs et export XML.</li>
+                                    <li>Réalisation des opérations de base de données (CRUD) en MySQL via Entity Framework.</li>
+                                </ul>
+                            </div>
+                            <div class="cv-item">
+                                <h6>Intranet GSB - Gestion des Frais</h6>
+                                <p>Développement d'un site web avec deux accès différents : "Visiteur" et "Comptable".</p>
+                                <ul>
+                                    <li>Création du système de connexion sécurisé (Login/Mot de passe).</li>
+                                    <li>Programmation de la validation et mise en paiement des fiches de frais.</li>
+                                </ul>
+                            </div>
+                            <div class="cv-item">
+                                <h6>Module de Suivi des Cumuls</h6>
+                                <ul>
+                                    <li>Création d'un formulaire avec affichage dynamique du total des frais.</li>
+                                    <li>Organisation du code en architecture MVC et sauvegarde sur GitHub.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cv-download">
+                    <a href="CV_ZIYAD_OUADI.pdf" target="_blank" class="btn primary"><i class="fas fa-download"></i> Télécharger la version PDF</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="competences" class="section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Compétences Techniques</h2>
+            <div class="skills-grid">
+                <div class="skill-card glass-card reveal" data-tilt>
+                    <i class="fas fa-code icon glow-purple floating-icon"></i>
+                    <h3>Développement Web</h3>
+                    <p>PHP, HTML, Architecture MVC</p>
+                </div>
+                <div class="skill-card glass-card reveal" data-tilt>
+                    <i class="fas fa-desktop icon glow-blue floating-icon" style="animation-delay: 0.2s;"></i>
+                    <h3>Développement Logiciel</h3>
+                    <p>C#</p>
+                </div>
+                <div class="skill-card glass-card reveal" data-tilt>
+                    <i class="fas fa-database icon glow-green floating-icon" style="animation-delay: 0.4s;"></i>
+                    <h3>Base de Données</h3>
+                    <p>MySQL, SQL Server</p>
+                </div>
+                <div class="skill-card glass-card reveal" data-tilt>
+                    <i class="fas fa-brain icon glow-orange floating-icon" style="animation-delay: 0.6s;"></i>
+                    <h3>IA & Python</h3>
+                    <p>LangChain, Ollama (RAG)</p>
+                </div>
+                <div class="skill-card glass-card reveal" data-tilt>
+                    <i class="fas fa-tools icon glow-yellow floating-icon" style="animation-delay: 0.8s;"></i>
+                    <h3>Outils & Système</h3>
+                    <p>Visual Studio, GitHub, Laragon, Windows</p>
+                </div>
+                <div class="skill-card glass-card reveal" data-tilt>
+                    <i class="fas fa-microchip icon glow-purple floating-icon" style="animation-delay: 1s;"></i>
+                    <h3>Hardware & Pro</h3>
+                    <p>Maintenance Hardware, Ciel Compta</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projets" class="section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Mes Réalisations</h2>
+            <div class="projects-grid">
+
+                <div class="project-card glass-card reveal border-neon" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-blue">React / TS</span>
+                        <span class="tag tag-green">Assistant IA</span>
+                        <span class="tag tag-purple">Design</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Assistant Virtuel (Chatbot) - INFOMAC</h3>
+                        <p class="description">Création d'un assistant conversationnel intelligent capable de répondre instantanément aux questions pour faciliter l'accès à l'information.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Utilisation :</strong> Interface simple comme un SMS.</li>
+                            <li><i class="fas fa-check"></i> <strong>Compréhension :</strong> Analyse du langage de tous les jours.</li>
+                            <li><i class="fas fa-check"></i> <strong>Résultat :</strong> Gain de temps pour l'utilisateur.</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer" style="display: flex; flex-direction: column; gap: 10px;">
+    <a href="https://github.com/Ouadi-Ziyad/Chatbot-Infomac-Stage" target="_blank" class="btn-link">Voir sur GitHub <i class="fab fa-github"></i></a>
+    <button class="btn secondary" onclick="openModal('modal-chatbot')" style="width: 100%; justify-content: center; font-size: 0.85rem;"><i class="fas fa-eye"></i> Preuves de Conception</button>
+                </div>
+                </div>
+
+                
+
+
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-blue">PHP / HTML</span>
+                        <span class="tag tag-green">Sécurité</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Site GSB - Gestion des Frais GSB M2</h3>
+                        <p class="description">Développement d'un site web avec deux accès différents : "Visiteur" et "Comptable".</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Sécurité :</strong> Connexion sécurisée (Login/MDP).</li>
+                            <li><i class="fas fa-check"></i> <strong>Fonctions :</strong> Validation et paiement par le comptable.</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer" style="display: flex; flex-direction: column; gap: 10px;">
+                        <a href="https://github.com/Ouadi-Ziyad/gsblaravelmission2d" target="_blank" class="btn-link">Voir sur GitHub <i class="fab fa-github"></i></a>
+                        <button class="btn secondary" onclick="openModal('modal-gsb')" style="width: 100%; justify-content: center; font-size: 0.85rem;"><i class="fas fa-eye"></i> Preuves de Conception</button>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-purple">C# .NET</span>
+                        <span class="tag tag-blue">MySQL</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Appli-CR - Secrétariat GSB M3</h3>
+                        <p class="description">Logiciel de bureau pour la gestion des visiteurs et la consultation de leurs rapports de visite.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Outils :</strong> Interface Windows Forms (C#).</li>
+                            <li><i class="fas fa-check"></i> <strong>Données :</strong> CRUD MySQL via Entity Framework.</li>
+                            <li><i class="fas fa-check"></i> <strong>Fonctions :</strong> Accès utilisateurs et export XML.</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer" style="display: flex; flex-direction: column; gap: 10px;">
+                        <a href="https://github.com/Ouadi-Ziyad/mission3c" target="_blank" class="btn-link">Voir sur GitHub <i class="fab fa-github"></i></a>
+                        <button class="btn secondary" onclick="openModal('modal-appli-cr')" style="width: 100%; justify-content: center; font-size: 0.85rem;"><i class="fas fa-eye"></i> Preuves de Conception</button>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal border-neon" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-purple">C# .NET</span>
+                        <span class="tag tag-blue">SQL Server</span>
+                        <span class="tag tag-green">Python / IA</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Gestion Cabinet & IA Locale</h3>
+                        <p class="description">Outil interne pour cabinet d'expertise comptable : planification, suivi de l'activité et intégration d'un assistant intelligent.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Logiciel :</strong> Tableaux de bord en C# (WinForms).</li>
+                            <li><i class="fas fa-check"></i> <strong>IA (RAG) :</strong> Moteur local avec LangChain et Ollama (Python).</li>
+                            <li><i class="fas fa-check"></i> <strong>Données :</strong> Modélisation via Entity Framework.</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer" style="display: flex; flex-direction: column; gap: 10px;">
+                        <a href="https://github.com/Ouadi-Ziyad/gestion-cabinet-ia" target="_blank" class="btn-link">Voir sur GitHub <i class="fab fa-github"></i></a>
+                        <button class="btn secondary" onclick="openModal('modal-ia')" style="width: 100%; justify-content: center; font-size: 0.85rem;"><i class="fas fa-eye"></i> Preuves de Conception</button>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-blue">PHP</span>
+                        <span class="tag tag-blue">SQL</span>
+                        <span class="tag tag-green">Sécurité</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>BTSClic - Plateforme de Paris</h3>
+                        <p class="description">Première étape d'une plateforme de paris en ligne, incluant un système de comptes et une connexion sécurisée.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Comptes :</strong> Création et annuaire d'utilisateurs.</li>
+                            <li><i class="fas fa-check"></i> <strong>Sécurité :</strong> Mots de passe hachés et sessions.</li>
+                            <li><i class="fas fa-check"></i> <strong>Objectif :</strong> Gérer une monnaie virtuelle et des paris.</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer" style="display: flex; flex-direction: column; gap: 10px;">
+                        <a href="https://github.com/Ouadi-Ziyad/btsclic" target="_blank" class="btn-link">Voir sur GitHub <i class="fab fa-github"></i></a>
+                        <button class="btn secondary" onclick="openModal('modal-btsclic')" style="width: 100%; justify-content: center; font-size: 0.85rem;"><i class="fas fa-eye"></i> Preuves de Conception</button>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-blue">PHP</span>
+                        <span class="tag tag-blue">SQL</span>
+                        <span class="tag tag-orange">API</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Pokédex - Gestion & API Tyradex</h3>
+                        <p class="description">Application web PHP permettant la gestion complète d'un Pokédex avec des opérations de base de données et l'intégration d'une API externe.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Fonctionnalités :</strong> Ajout, modification de nom, suppression et affichage détaillé des Pokémon.</li>
+                            <li><i class="fas fa-check"></i> <strong>Données :</strong> Exploitation de l'API Tyradex combinée à une base de données relationnelle (clés étrangères).</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer" style="display: flex; flex-direction: column; gap: 10px;">
+                        <a href="https://github.com/Ouadi-Ziyad/pokedexdevoiroddoz" target="_blank" class="btn-link">Voir sur GitHub <i class="fab fa-github"></i></a>
+                        <button class="btn secondary" onclick="openModal('modal-pokedex')" style="width: 100%; justify-content: center; font-size: 0.85rem;"><i class="fas fa-eye"></i> Preuves de Conception</button>
+                    </div>
+                </div>
+                <div class="project-card glass-card reveal" data-tilt>
+  <div class="card-header">
+    <span class="tag tag-blue">GLPI</span>
+    <span class="tag tag-green">Helpdesk</span>
+    <span class="tag tag-purple">Ticketing</span>
+  </div>
+  <div class="card-body">
+    <h3>GLPI - Gestion des Tickets Informatiques</h3>
+    <p class="description">Utilisation de GLPI, un outil professionnel de gestion des demandes d'assistance informatique, pour créer, traiter et résoudre des tickets d'incidents.</p>
+    <ul>
+      <li><i class="fas fa-check"></i> <strong>Tickets :</strong> Création et traitement de demandes d'assistance.</li>
+      <li><i class="fas fa-check"></i> <strong>Suivi :</strong> Historique complet des interventions réalisées.</li>
+      <li><i class="fas fa-check"></i> <strong>Résolution :</strong> Clôture des tickets avec compte-rendu d'intervention.</li>
+    </ul>
+  </div>
+  <div class="card-footer" style="display: flex; flex-direction: column; gap: 10px;">
+    <button class="btn secondary" onclick="openModal('modal-glpi')" style="width: 100%; justify-content: center; font-size: 0.85rem;"><i class="fas fa-eye"></i> Preuves de Conception</button>
+  </div>
+</div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Certifications & Preuves</h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-blue">PIX</span>
+                        <span class="tag tag-purple">Niveau Avancé</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Certification Pix 2026</h3>
+                        <p class="description">Attestation officielle de compétences numériques de niveau "Avancé 1".</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Score :</strong> 566 / 895 points.</li>
+                            <li><i class="fas fa-check"></i> <strong>Établissement :</strong> Lycée Voillaume.</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="certification-pix-20260220.pdf" target="_blank" class="btn-link">Voir le certificat <i class="fas fa-file-pdf"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-blue">PIX</span>
+                        <span class="tag tag-green">Compétences</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Certification Pix 2023</h3>
+                        <p class="description">Première attestation officielle validant les compétences numériques de base.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Score :</strong> 175 points.</li>
+                            <li><i class="fas fa-check"></i> <strong>Établissement :</strong> LP Léonard de Vinci.</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="certification-pix-20230313.pdf" target="_blank" class="btn-link">Voir le certificat <i class="fas fa-file-pdf"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-blue">CNIL</span>
+                        <span class="tag tag-purple">RGPD</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>L'Atelier RGPD</h3>
+                        <p class="description">Attestation officielle de réussite au Module 1 : Le RGPD et ses notions clés.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Évaluation :</strong> 93% de réussite.</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="Ouadi_Ziyad_Attestation_L'atelier-RGPD.pdf" target="_blank" class="btn-link">Voir l'attestation <i class="fas fa-file-pdf"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-blue">CNIL</span>
+                        <span class="tag tag-green">Signature</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>RGPD - Preuve Signée</h3>
+                        <p class="description">Version de l'attestation CNIL intégrant une signature électronique certifiée par un tiers de confiance.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Validation :</strong> Document signé numériquement.</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="Ouadi_Ziyad_signer_électroniquement.pdf" target="_blank" class="btn-link">Voir le document <i class="fas fa-file-pdf"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-blue">ANSSI</span>
+                        <span class="tag tag-red">Cybersécurité</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>SecNumacadémie</h3>
+                        <p class="description">Module 2 : Sécurité de l'authentification. Maîtrise des principes et attaques sur les mots de passe.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Évaluation :</strong> 84% de moyenne globale.</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="Ouadi_Ziyad_Projet_E-learning.pdf" target="_blank" class="btn-link">Voir le relevé <i class="fas fa-file-pdf"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-red">Gouv.fr</span>
+                        <span class="tag tag-red">Cybersécurité</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>SensCyber - Attestation</h3>
+                        <p class="description">Attestation individuelle de suivi de l'e-sensibilisation pour la protection numérique.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Validation :</strong> Agir pour contribuer à sa sécurité.</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="Attestation Sens Cyber_OUADI_Ziyad.pdf" target="_blank" class="btn-link">Voir l'attestation <i class="fas fa-file-pdf"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-red">Gouv.fr</span>
+                        <span class="tag tag-green">Résultats</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>SensCyber - Relevé</h3>
+                        <p class="description">Détail des scores obtenus aux différents chapitres de la formation SensCyber.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Évaluation :</strong> Moyenne générale de 67,89%.</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="OUADI_Ziyad_Scores_SensCyber.pdf" target="_blank" class="btn-link">Voir les scores <i class="fas fa-file-pdf"></i></a>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card reveal" data-tilt>
+                    <div class="card-header">
+                        <span class="tag tag-orange">AFP & Google</span>
+                        <span class="tag tag-purple">OSINT</span>
+                    </div>
+                    <div class="card-body">
+                        <h3>Investigation Numérique</h3>
+                        <p class="description">Affinez vos recherches pour n'obtenir que l'essentiel. Techniques de recherche avancées (OSINT).</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> <strong>Validation :</strong> Certificat AFP et Google News Initiative.</li>
+                        </ul>
+                    </div>
+                    <div class="card-footer">
+                        <a href="OUADI.Ziyad.mooc_AFP_module1.pdf" target="_blank" class="btn-link">Voir le certificat <i class="fas fa-file-pdf"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+   <section id="veille" class="section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Veille Technologique</h2>
+            
+            <div class="veille-intro glass-card reveal" data-tilt style="text-align: center; margin-bottom: 30px; padding: 30px;">
+                <h3 class="highlight">Sujet : L'IA générative dans le code</h3>
+                <p>Analyse de l'impact des outils comme GitHub Copilot et NVIDIA Omniverse sur le métier de développeur.</p>
+            </div>
+
+            <div class="pdf-viewer glass-card reveal" data-tilt>
+                <iframe src="veille.pdf" width="100%" height="600px"></iframe>
+                <div class="pdf-fallback">
+                    <p>Affichage trop petit ? <a href="veille.pdf" target="_blank" class="highlight">Ouvrir en plein écran</a></p>
+                </div>
+            </div>
+
+            <div class="veille-outils glass-card reveal" data-tilt style="margin-top: 40px; padding: 30px; text-align: center;">
+                <h3 class="highlight"><i class="fas fa-bell"></i> Outil de suivi : Google Alerts</h3>
+                <p style="margin-bottom: 20px;">En complément de mes recherches manuelles, j'ai automatisé ma veille grâce à Google Alerts. Cela me permet d'être notifié en temps réel des dernières actualités et articles pertinents concernant l'IA générative dans le code.</p>
+                <div style="display: flex; justify-content: center;">
+                    <div class="image-wrapper" style="width: 100%; max-width: 800px; position: relative;">
+                        <img src="googlealerte.png" alt="Capture d'écran des alertes Google" loading="lazy" style="border-radius: 8px; width: 100%; object-fit: contain;">
+                        <button class="btn-expand" onclick="openFullscreen('googlealerte.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <footer id="contact" class="footer glass-card border-top-neon">
+        <div class="container footer-content">
+            <div class="contact-info">
+                <h3>Contactez-moi</h3>
+                <p>N'hésitez pas à m'envoyer un message pour toute opportunité ou question.</p>
+                <form action="mailto:ziyadouadi7@gmail.com" method="POST" enctype="text/plain" class="contact-form">
+                    <input type="text" name="Nom" placeholder="Nom" required>
+                    <input type="email" name="Email" placeholder="Email" required>
+                    <textarea name="Message" rows="5" placeholder="Message" required></textarea>
+                    <button type="submit" class="btn primary">Envoyer le message</button>
+                </form>
+            </div>
+            
+            <div class="socials">
+                <a href="https://github.com/Ouadi-Ziyad" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Ziyad Ouadi - Portfolio BTS SIO</p>
+        </div>
+    </footer>
+
+    <div id="modal-ia" class="modal">
+        <div class="modal-content glass-card border-neon">
+            <span class="close-modal" onclick="closeModal('modal-ia')">&times;</span>
+            <h2 class="highlight" style="margin-bottom: 10px; font-size: 2rem;"><i class="fas fa-brain"></i> Preuves de Conception IA</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: var(--text-secondary);">Voici les captures illustrant la liaison entre l'interface utilisateur, la logique métier et le moteur d'Intelligence Artificielle.</p>
+            
+            <div class="poc-grid">
+                <div class="poc-pair">
+                    <h3>1. Interface Principale & Logique d'Affichage (C#)</h3>
+                    <p>À gauche, le tableau de bord métier affichant les données. À droite, la méthode C# chargée de récupérer et d'afficher ces données depuis la base SQL.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper">
+                            <img src="tableaudebord.png" alt="Interface Tableau de bord" loading="lazy">
+                            <button class="btn-expand" onclick="openFullscreen('tableaudebord.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                        <div class="image-wrapper">
+                            <img src="affichertableaudebord.png" alt="Code Afficher Tableau de bord" loading="lazy">
+                            <button class="btn-expand" onclick="openFullscreen('affichertableaudebord.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>2. Saisie Utilisateur & Événement (C#)</h3>
+                    <p>L'interface de création d'une nouvelle tâche et le code backend déclenché par le bouton "Valider", assurant l'enregistrement sécurisé en base de données.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper">
+                            <img src="ajoutache.png" alt="Interface Ajout Tache" loading="lazy">
+                            <button class="btn-expand" onclick="openFullscreen('ajoutache.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                        <div class="image-wrapper">
+                            <img src="btnvaliderclick.png" alt="Code Bouton Valider" loading="lazy">
+                            <button class="btn-expand" onclick="openFullscreen('btnvaliderclick.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>3. Ingestion de Données pour l'IA (Python)</h3>
+                    <p>L'exécution du script Python et son code source, permettant de lire des documents PDF pour construire la base de connaissances locale de l'IA (technologie RAG).</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper">
+                            <img src="ingestpdfpy.png" alt="Terminal Python" loading="lazy">
+                            <button class="btn-expand" onclick="openFullscreen('ingestpdfpy.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                        <div class="image-wrapper">
+                            <img src="ingestpdfpycode.png" alt="Code Python Ingestion" loading="lazy">
+                            <button class="btn-expand" onclick="openFullscreen('ingestpdfpycode.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>4. Processus RAG : Recherche & Rédaction de l'IA</h3>
+                    <p>Les étapes internes du moteur IA : d'abord la recherche des informations pertinentes dans sa base de données vectorielle, puis la rédaction de la réponse finale.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper">
+                            <img src="etaperecherche.png" alt="Etape de recherche IA" loading="lazy">
+                            <button class="btn-expand" onclick="openFullscreen('etaperecherche.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                        <div class="image-wrapper">
+                            <img src="etaperedaction.png" alt="Etape de redaction IA" loading="lazy">
+                            <button class="btn-expand" onclick="openFullscreen('etaperedaction.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>5. Requête vers l'Assistant & Résultat Final</h3>
+                    <p>Le code C# gérant l'envoi de la question à l'API locale, et le résultat pertinent généré par l'assistant comptable directement dans l'interface Windows Forms.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper">
+                            <img src="btnEnvoyerIaClick.png" alt="Code Envoi IA" loading="lazy">
+                            <button class="btn-expand" onclick="openFullscreen('btnEnvoyerIaClick.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                        <div class="image-wrapper">
+                            <img src="Exemple_IA_Comptable.png" alt="Début Résultat IA" loading="lazy">
+                            <button class="btn-expand" onclick="openFullscreen('Exemple_IA_Comptable.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                        <div class="image-wrapper">
+                            <img src="Suite_Exemple_IA_Comptable.png" alt="Suite Résultat IA" loading="lazy">
+                            <button class="btn-expand" onclick="openFullscreen('Suite_Exemple_IA_Comptable.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-chatbot" class="modal">
+        <div class="modal-content glass-card border-neon">
+            <span class="close-modal" onclick="closeModal('modal-chatbot')">&times;</span>
+            <h2 class="highlight" style="margin-bottom: 10px; font-size: 2rem;"><i class="fas fa-robot"></i> Preuves de Conception : Assistant Virtuel</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: var(--text-secondary);">Découvrez le fonctionnement de l'assistant à travers ces captures d'écran, pensé pour être accessible à tous.</p>
+            
+            <div class="poc-grid">
+                <div class="poc-pair">
+                    <h3>1. L'écran de démarrage</h3>
+                    <p>Voici l'écran d'accueil de l'assistant. Le design a été conçu pour être très épuré et ressembler aux applications de messagerie que l'on utilise tous les jours (comme les SMS ou WhatsApp). Le but est que n'importe qui se sente à l'aise pour l'utiliser du premier coup, sans aucun mode d'emploi.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="screeninfomac.png" alt="Écran d'accueil du Chatbot" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('screeninfomac.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+             <div class="poc-pair">
+                    <h3>2. Le cerveau du Chatbot : Analyse des mots-clés (Python)</h3>
+                    <p>Sur cette image de code, on voit comment le robot "réfléchit". La ligne <code>msg = user_message.lower()</code> met d'abord la phrase de l'utilisateur en minuscules pour faciliter la lecture. Ensuite, les lignes contenant <code>if</code> (qui veut dire "si" en anglais) vérifient si la personne a tapé certains mots précis (comme "réparation" ou "cassé"). Si le robot détecte ces mots, la commande <code>return</code> lui donne la réponse exacte à renvoyer. C'est un système de tri simple, mais extrêmement rapide !</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="screeninfomac2.png" alt="Code Python de l'assistant" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('screeninfomac2.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>3. Le messager : Envoi et réception (React)</h3>
+                    <p>Cette image montre la partie du programme qui fait le lien entre l'écran de l'utilisateur et le cerveau du robot. La commande <code>await fetch("/api/chat", ...)</code> est cruciale : c'est le facteur qui expédie la question posée à travers le réseau. Dès que la réponse du robot revient, la fonction <code>setMessages(...)</code> l'attrape et ordonne à l'écran de la dessiner sous forme de nouvelle bulle de discussion, pour que l'utilisateur puisse la lire instantanément.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="screeninfomac3.png" alt="Code React de l'interface" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('screeninfomac3.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<div id="modal-pokedex" class="modal">
+        <div class="modal-content glass-card border-neon">
+            <span class="close-modal" onclick="closeModal('modal-pokedex')">&times;</span>
+            <h2 class="highlight" style="margin-bottom: 10px; font-size: 2rem;"><i class="fas fa-gamepad"></i> Preuves de Conception : Pokédex Interactif</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: var(--text-secondary);">Découvrez les coulisses de l'application, expliquées simplement pour tous.</p>
+            
+            <div class="poc-grid">
+                
+                <div class="poc-pair">
+                    <h3>1. Ce que voit l'utilisateur (L'interface)</h3>
+                    <p>Voici l'écran principal du site. L'objectif était de créer un tableau de bord clair où l'on peut voir la liste des éléments, en ajouter de nouveaux facilement via un formulaire, ou utiliser les boutons d'action pour modifier ou supprimer une ligne existante d'un simple clic.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="pokedexdevoiroddozvisuel1.png" alt="Interface Visuelle Pokédex" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('pokedexdevoiroddozvisuel1.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>2. Le bouclier de sécurité (Code Action)</h3>
+                    <p>Ce bout de code agit comme un vigile de sécurité très strict. Quand un utilisateur veut ajouter ou modifier une information, ce programme nettoie et prépare les données avant de les enregistrer. Cela empêche les personnes malintentionnées de pirater le site en y injectant de faux ordres.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="pokedexdevoiroddozcode1.png" alt="Code de Sécurité SQL" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('pokedexdevoiroddozcode1.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>3. Le dictionnaire automatique (Code API)</h3>
+                    <p>Pour éviter d'avoir à saisir manuellement toutes les caractéristiques de chaque élément, une automatisation a été mise en place. Le programme va lire un gigantesque dictionnaire disponible sur internet (une API), récupère les informations brutes, puis les traduit automatiquement pour les afficher sur le site.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="pokedexdevoiroddozcode2.png" alt="Code Appel API" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('pokedexdevoiroddozcode2.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>4. L'organisation des tiroirs (Code de Base de Données)</h3>
+                    <p>Ceci est le plan de construction de notre mémoire. Pour ne rien perdre, les informations sont rangées dans des "tiroirs" (des tables). Ce code montre comment on crée une serrure spéciale (une clé étrangère) qui relie solidement les informations de base d'un élément avec ses détails plus complexes.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="pokedexdevoiroddozcode3.png" alt="Code Structure Base de Données" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('pokedexdevoiroddozcode3.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div id="modal-btsclic" class="modal">
+        <div class="modal-content glass-card border-neon">
+            <span class="close-modal" onclick="closeModal('modal-btsclic')">&times;</span>
+            <h2 class="highlight" style="margin-bottom: 10px; font-size: 2rem;"><i class="fas fa-users"></i> Preuves de Conception : BTSClic</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: var(--text-secondary);">Découvrez comment la sécurité et l'identification des joueurs ont été mises en place.</p>
+            
+            <div class="poc-grid">
+                
+                <div class="poc-pair">
+                    <h3>1. L'accueil des joueurs (Le Visuel)</h3>
+                    <p>Voici l'interface par laquelle passent tous les utilisateurs. Ils peuvent soit se connecter s'ils ont déjà un compte, soit s'inscrire. L'affichage est pensé pour être direct et sans distraction, guidant l'utilisateur vers la création de son profil de parieur.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="btsclicvisuel1.png" alt="Interface de connexion BTSClic" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('btsclicvisuel1.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>2. Le coffre-fort des mots de passe (Code Sécurité)</h3>
+                    <p>C'est le cœur de la sécurité du site. Au lieu d'enregistrer le mot de passe "en clair" (ce qui serait très dangereux en cas de piratage), ce code le transforme en une suite de caractères indéchiffrable (un "hash"). Ainsi, même l'administrateur de la base de données ne peut pas connaître les mots de passe des joueurs.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="btsclic_hash.png" alt="Code de hachage des mots de passe" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('btsclic_hash.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>3. Le badge d'accès VIP (Code Session)</h3>
+                    <p>Une fois que le site a vérifié que le mot de passe est correct, il doit se souvenir du joueur pour qu'il n'ait pas à se reconnecter à chaque clic. Ce code crée une "session" : c'est comme donner un badge virtuel temporaire à l'utilisateur pendant toute la durée de sa visite.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="btsclic_session.png" alt="Code de gestion des sessions" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('btsclic_session.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>4. Le registre des membres (Code Annuaire)</h3>
+                    <p>Pour qu'une plateforme de paris fonctionne, il faut pouvoir voir les autres joueurs. Ce code agit comme un bibliothécaire : il va interroger le registre (la base de données) et lui demande de récupérer la liste complète de tous les utilisateurs inscrits pour l'afficher à l'écran.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="btsclic_annuaire.png" alt="Code SQL de l'annuaire" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('btsclic_annuaire.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+<div id="modal-gsb" class="modal">
+        <div class="modal-content glass-card border-neon">
+            <span class="close-modal" onclick="closeModal('modal-gsb')">&times;</span>
+            <h2 class="highlight" style="margin-bottom: 10px; font-size: 2rem;"><i class="fas fa-file-invoice-dollar"></i> Preuves de Conception : Gestion des Frais GSB M2</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: var(--text-secondary);">Découvrez le moteur de l'application : des interfaces utilisateurs jusqu'au traitement sécurisé du remboursement.</p>
+            
+            <div class="poc-grid">
+                
+                <div class="poc-pair">
+                    <h3>1. Table Comptable SQL</h3>
+                    <p>Voici la base de donnée de l'application : la table comptable dans mySQL. On y voit les champs essentiels (identifiant, login, mot de passe, adresse) qui permettent au système de reconnaître un comptable et de lui accorder ses droits spécifiques, distincts de ceux d'un simple visiteur.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="mission2dvisuel.png" alt="Interface de Connexion et d'Accueil Initial" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('mission2dvisuel.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>2. Le déploiement du serveur Laravel afin de faire fonctionner le projet</h3>
+                    <p>Avant de pouvoir utiliser l'application, il faut la lancer. Cette capture montre le terminal dans lequel la commande php artisan serve est exécutée. C'est elle qui démarre le serveur web Laravel en local : le projet tourne sur une adresse dédiée et est prêt à recevoir les connexions des visiteurs et des comptables.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="mission2dvisuel2.png" alt="Tableau de Bord Utilisateur" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('mission2dvisuel2.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>4. L'édition de fiche à mettre en paiement (Génération PDF)</h3>
+                    <p>Cette fonctionnalité avancée permet au comptable de sélectionner un visiteur précis ainsi qu'une période (mois et année) pour générer et télécharger la fiche de remboursement correspondante au format PDF, prête à être transmise au service financier.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="mission2dvisuel4.png" alt="Liste des Rapports de Frais pour Validation" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('mission2dvisuel4.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>5. Suivi du paiement des fiches de frais</h3>
+                    <p>Voici le tableau de bord réservé au service comptabilité. Le comptable peut y voir en un clin d'œil toutes les fiches en attente, les sélectionner et déclencher leur mise en paiement.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="gsb_visuel_comptable.png" alt="Interface de suivi des paiements GSB" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('gsb_visuel_comptable.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>6. L'agent de sécurité (Sécurité et Rôles)</h3>
+                    <p>Ce code s'active au moment de la connexion. Il agit comme un agent de sécurité à l'entrée d'un bâtiment : il vérifie l'identité de la personne, détermine si elle est un simple "visiteur" ou un "comptable", et lui donne le badge (la session) correspondant pour limiter ses accès.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="gsb_code_roles.png" alt="Code de gestion des rôles" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('gsb_code_roles.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>7. Le traitement du dossier (Logique Métier)</h3>
+                    <p>C'est ici que le travail se fait. Quand le comptable clique sur "Valider", ce programme prend le relais. Il vérifie d'abord que l'ordre vient bien d'un comptable autorisé, puis il rassemble les fiches sélectionnées et déclenche la procédure de remboursement automatique.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="gsb_code_metier.png" alt="Code de la logique métier de remboursement" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('gsb_code_metier.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>8. Le coup de tampon officiel (Code SQL)</h3>
+                    <p>C'est la dernière étape, cruciale pour l'entreprise. Ce code communique avec les archives (la base de données) de manière hautement sécurisée. Il modifie le statut officiel de la fiche de frais pour la passer en état "Remboursé" (RB) et enregistre la date de l'opération.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="gsb_code_sql.png" alt="Code SQL de mise à jour des états" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('gsb_code_sql.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="poc-pair">
+  <h3>9. La répartition des tâches du projet (Trello)</h3>
+  <p>Pour organiser notre travail sur ce projet, j'ai utilisé Trello avec mon camarade Alan. Nous avons découpé le projet en petites tâches : j'ai pris en charge la mise en place de l'environnement Laravel, la sécurisation des accès et la fonctionnalité de génération de PDF. Alan s'est occupé de la base de données, du contrôleur comptable et des tests. Toutes nos tâches sont marquées "Finaliser" en vert, ce qui montre que nous avons bien terminé l'ensemble du projet.</p>
+  <div class="poc-images">
+    <div class="image-wrapper" style="width: 100%;">
+      <img src="trellovisuel2.png" alt="Tableau Trello GSB Mission 2D" loading="lazy" style="max-height: 400px; object-fit: contain;">
+      <button class="btn-expand" onclick="openFullscreen('trellovisuel2.png')"><i class="fas fa-expand"></i> Agrandir</button>
+    </div>
+  </div>
+</div>
+
+            </div>
+        </div>
+    </div>
+<div id="modal-appli-cr" class="modal">
+        <div class="modal-content glass-card border-neon">
+            <span class="close-modal" onclick="closeModal('modal-appli-cr')">&times;</span>
+            <h2 class="highlight" style="margin-bottom: 10px; font-size: 2rem;"><i class="fas fa-desktop"></i> Preuves de Conception : Appli-CR Secrétariat M3</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: var(--text-secondary);">Découvrez les interfaces d'utilisation et le fonctionnement interne de ce logiciel de bureau robuste et automatisé.</p>
+            
+            <div class="poc-grid">
+                
+                <div class="poc-pair">
+                    <h3>1. Menu Principal de l'Application</h3>
+                    <p>Cet écran d'accueil permet à la secrétaire de naviguer facilement vers les différentes fonctionnalités du logiciel, centralisant l'accès à la gestion des visiteurs et à la consultation des différents rapports de visite.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="mission3cvisuel1.png" alt="Menu Principal Appli-CR" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('mission3cvisuel1.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>2. Supprimer un visiteur de la liste</h3>
+                    <p>Quand un visiteur médical quitte l'entreprise, la secrétaire ouvre cette fenêtre. Elle voit la liste de tous les visiteurs, clique sur le nom de celui à retirer, puis appuie sur "Supprimer le visiteur sélectionné". Sa fiche disparaît alors définitivement de la base de données. Cela évite d'avoir des profils fantômes d'anciens visiteurs.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="mission3cvisuel2.png" alt="Gestion des Visiteurs" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('mission3cvisuel2.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>3. Schéma de la base de données</h3>
+                    <p>Cet écran présente la structure de la base de données utilisée par l'application. Il montre les relations entre les différentes tables et les contraintes de données.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="mission3cvisuel4.png" alt="Consultation des Rapports" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('mission3cvisuel4.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>4. Ajouter un nouveau visiteur (avec login automatique)</h3>
+                    <p>Ce formulaire permet d'enregistrer un nouveau visiteur médical dans le système. La secrétaire remplit son nom, prénom, adresse et date d'embauche. Le point fort : le champ "Login" et le "Mot de passe" sont générés automatiquement par le logiciel, la secrétaire n'a rien à inventer. Elle clique sur "Enregistrer" et le nouveau visiteur est immédiatement sauvegardé.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="mission3cvisuel5.png" alt="Administration et Gestion" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('mission3cvisuel5.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>5. Consulter les rapports de visite d'un visiteur</h3>
+                    <p>Cette fenêtre permet à la secrétaire de consulter l'historique complet des visites médicales d'un visiteur. Elle sélectionne son nom dans la liste déroulante en haut, et le tableau affiche automatiquement toutes ses visites : la date, le médecin rencontré, le motif du rendez-vous et le bilan. Le bouton "Exporter en XML" permet ensuite d'envoyer ces données à d'autres logiciels de l'entreprise dans un format universel.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="appli_cr_visuel.png" alt="Interface du logiciel de bureau Appli-CR" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('appli_cr_visuel.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>6. La génération automatique du login et du mot de passe</h3>
+                    <p>Voici le bout de programme qui se déclenche dès que la secrétaire tape le nom et le prénom d'un nouveau visiteur. Il fabrique automatiquement un identifiant de connexion en combinant les premières lettres du nom et du prénom, et génère un mot de passe aléatoire. La secrétaire n'a plus rien à inventer : tout est créé en une fraction de seconde, sans risque d'erreur ou de doublon.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="appli_cr_logique.png" alt="Code de génération automatique d'identifiants" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('appli_cr_logique.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>7. Comment le logiciel parle à la base de données (Entity Framework)</h3>
+                    <p>Pour enregistrer ou lire des informations, un logiciel doit "parler" à sa base de données. Ce code montre la façon dont la programmation de cette communication a été faite : au lieu d'écrire des requêtes SQL complexes, une technologie appelée Entity Framework est utilisée, permettant de manipuler les données directement en C#, comme si c'étaient de simples objets. Cela rend le code plus lisible, plus fiable et plus facile à maintenir.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="appli_cr_entity.png" alt="Code d'accès aux données via Entity Framework" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('appli_cr_entity.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>8. L'export des données en fichier XML</h3>
+                    <p>Quand la secrétaire clique sur "Exporter en XML", ce code entre en action. Il récupère tous les rapports affichés à l'écran et les convertit dans un format de fichier appelé XML, un format texte universel que pratiquement n'importe quel logiciel au monde sait lire. C'est l'équivalent d'une traduction : les données du logiciel sont "traduites" dans une langue commune pour pouvoir être partagées avec d'autres systèmes informatiques de l'entreprise.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="appli_cr_xml.png" alt="Code de sérialisation et d'export XML" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('appli_cr_xml.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+<div class="poc-pair">
+                    <h3>9. La répartition des tâches du projet (Trello)</h3>
+                    <p>Pour ce projet, j'ai également travaillé avec Alan en utilisant Trello pour nous répartir les tâches. De mon côté, j'ai développé le menu d'accueil, le module de consultation des rapports et la partie ajout et suppression des visiteurs. Alan a géré la connexion à la base de données et la mise en place du menu principal. Toutes nos tâches sont marquées "Finalisé" en vert, preuve que nous avons terminé le projet.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="trellovisuel.png" alt="Tableau Trello GSB Mission 3C" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('trellovisuel.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div> </div> </div> <div id="modal-glpi" class="modal">
+        <div class="modal-content glass-card border-neon">
+            <span class="close-modal" onclick="closeModal('modal-glpi')">&times;</span>
+            <h2 class="highlight" style="margin-bottom: 10px; font-size: 2rem;"><i class="fas fa-ticket-alt"></i> Preuves de Conception : GLPI</h2>
+            <p style="text-align: center; margin-bottom: 40px; color: var(--text-secondary);">Voici comment j'ai utilisé GLPI pour gérer des demandes d'assistance informatique, de la réception du ticket jusqu'à sa résolution.</p>
+            
+            <div class="poc-grid">
+
+                <div class="poc-pair">
+                    <h3>1. Un ticket d'assistance traité dans GLPI</h3>
+                    <p>Voici un exemple de ticket traité dans GLPI. La mission : préparer l'ordinateur d'un nouveau stagiaire. J'y détaille toutes les actions effectuées, comme la création de son compte Windows et l'installation de ses logiciels, avant d'informer le demandeur que le poste est prêt.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="glpivisuel1.png" alt="Ticket GLPI demande droits et installation logiciel" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('glpivisuel1.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="poc-pair">
+                    <h3>2. Clôturer un ticket : marquer l'intervention comme terminée</h3>
+                    <p>Une fois le travail terminé, il est indispensable de clôturer le ticket. Sur cet écran, je valide la fin de mon intervention en ajoutant un bref résumé des actions réalisées. Cela permet de garder une trace claire et officielle de la résolution du problème.</p>
+                    <div class="poc-images">
+                        <div class="image-wrapper" style="width: 100%;">
+                            <img src="glpivisuel2.png" alt="Clôture ticket GLPI résolution intervention technique" loading="lazy" style="max-height: 400px; object-fit: contain;">
+                            <button class="btn-expand" onclick="openFullscreen('glpivisuel2.png')"><i class="fas fa-expand"></i> Agrandir</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div> </div> </div> <div id="fullscreen-modal" class="fullscreen-modal">
+        <span class="close-fullscreen" onclick="closeFullscreen()">&times;</span>
+        <img class="fullscreen-image" id="fullscreen-img" src="">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
